@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: pharmacy-service
+  datasource:
+    url: jdbc:postgresql://localhost:5432/inventory_db
+    username: postgres
+    password: vietanh2k5
+  jpa:
+    hibernate:
+      ddl-auto: update
+  cache:
+    type: redis
+    redis:
+      time-to-live: 1m
+      cache-null-values: false
+  data:
+    redis:
+      host: localhost
+      port: 6379
